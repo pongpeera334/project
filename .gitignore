@@ -1,0 +1,104 @@
+# Computer Center Intranet System - Git Ignore File
+
+# Configuration Files (contains sensitive data)
+config/database.php
+config/config.local.php
+
+# Uploaded Files
+uploads/*
+!uploads/.gitkeep
+
+# Logs
+*.log
+logs/*
+!logs/.gitkeep
+
+# Temporary Files
+*.tmp
+*.temp
+*.cache
+*.bak
+*.swp
+*~
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+.buildpath
+
+# Composer
+/vendor/
+composer.lock
+composer.phar
+
+# Node Modules (if using npm)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment Files
+.env
+.env.local
+.env.*.local
+
+# Database Backups
+*.sql.gz
+*.sql.zip
+backups/*
+!backups/.gitkeep
+
+# Session Files
+sessions/*
+!sessions/.gitkeep
+
+# Cache Files
+cache/*
+!cache/.gitkeep
+
+# Build Files
+dist/
+build/
+
+# Test Files
+tests/coverage/
+.phpunit.result.cache
+
+# Documentation Build
+docs/_build/
+
+# Sensitive Information
+*.key
+*.pem
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+
+# Backup Files
+*.backup
+*.old
+
+# Error Logs
+error_log
+php_error.log
+
+# htaccess backup
+.htaccess.bak
+
+# Keep empty directories
+!.gitkeep

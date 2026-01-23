@@ -486,7 +486,6 @@ body {
     transition: all 0.3s ease;
     border-radius: 8px;
     position: relative;
-    overflow: hidden;
 }
 
 #sidebarToggleDesktop:hover,
